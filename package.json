@@ -1,0 +1,39 @@
+{
+  "name": "signalscope",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "node -e \"import('node:fs').then((fs) => { for (const p of ['dist', 'server.js']) fs.rmSync(p, { recursive: true, force: true }); })\"",
+    "lint": "tsc --noEmit",
+    "test": "tsx --test src/logic/waveforms.test.ts src/logic/plotData.test.ts src/logic/signalWaveforms.test.ts src/logic/nonPeriodicSignals.test.ts src/logic/nonPeriodicPlotData.test.ts src/logic/discreteTime.test.ts src/logic/samplingTheory.test.ts src/logic/aliasing.test.ts src/logic/harmonicAnalysis.test.ts src/logic/reconstruction.test.ts src/logic/fourierSeries.test.ts src/logic/expressionParser.test.ts src/logic/equationPlotData.test.ts src/utils/chartData.test.ts src/utils/sineDisplay.test.ts src/utils/signalDisplay.test.ts src/utils/nonPeriodicDisplay.test.ts src/utils/timeRange.test.ts src/data/signalPresets.test.ts src/data/signalLearningContent.test.ts src/utils/signalLandmarks.test.ts src/utils/samplingDisplay.test.ts src/utils/discreteChartData.test.ts src/utils/samplingAnalysis.test.ts src/utils/fourierDisplay.test.ts src/utils/fourierChartData.test.ts src/data/discreteTimeLearningContent.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "chart.js": "^4.6.4",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-chartjs-2": "^6.0.2",
+    "react-dom": "^19.0.1",
+    "react-router-dom": "^7.18.8",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2",
+    "@types/express": "^4.17.21"
+  }
+}
